@@ -32,10 +32,12 @@ Additional CSS media queries are used to adjust the Home page hero section, text
 The website was tested at both desktop and mobile-sized browser dimensions. Testing included resizing the browser and using portrait-oriented dimensions to verify that content remained usable and readable.
 
 Simulated-Phone/Portrait View:
+
 <img width="495" height="852" alt="port" src="https://github.com/user-attachments/assets/5167beb0-7802-4a89-b6e5-326a4c475841" />
 
 
 
 
 Desktop View:
+
 <img width="2047" height="1099" alt="wide" src="https://github.com/user-attachments/assets/89c9a091-9f6a-472e-9d3d-3eed473ff547" />
